@@ -41,6 +41,7 @@ export default {
     current: 'Lieu sélectionné',
     now: 'Conditions actuelles',
     nowShort: 'Maintenant',
+    feelsLike: 'Ressenti',
     title: 'Choisissez un lieu',
     label: 'Carte satellite',
     hint: 'Cliquez sur la carte pour sélectionner un lieu.',

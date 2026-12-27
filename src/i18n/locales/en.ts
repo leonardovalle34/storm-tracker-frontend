@@ -41,6 +41,7 @@ export default {
     current: 'Selected location',
     now: 'Current conditions',
     nowShort: 'Now',
+    feelsLike: 'Feels like',
     title: 'Choose a location',
     label: 'Satellite map',
     hint: 'Click the map to select a location.',
