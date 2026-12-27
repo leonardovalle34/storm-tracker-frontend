@@ -41,6 +41,7 @@ export default {
     current: 'Ausgewählter Ort',
     now: 'Aktuelle Bedingungen',
     nowShort: 'Jetzt',
+    feelsLike: 'Gefühlt',
     title: 'Ort wählen',
     label: 'Satellitenkarte',
     hint: 'Klicke auf die Karte, um einen Ort auszuwählen.',

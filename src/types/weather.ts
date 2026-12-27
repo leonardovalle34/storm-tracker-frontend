@@ -37,6 +37,7 @@ export interface CurrentWeather {
   temperature_2m?: number | null
   weather_code?: number | null
   wind_speed_10m?: number | null // knots, like the hourly wind
+  apparent_temperature?: number | null
 }
 
 export interface ForecastResponse {

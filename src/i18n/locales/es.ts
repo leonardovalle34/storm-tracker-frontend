@@ -41,6 +41,7 @@ export default {
     current: 'Ubicación seleccionada',
     now: 'Condiciones actuales',
     nowShort: 'Ahora',
+    feelsLike: 'Sensación',
     title: 'Elige un lugar',
     label: 'Mapa satelital',
     hint: 'Haz clic en el mapa para seleccionar un lugar.',
